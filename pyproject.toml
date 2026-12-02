@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ads-pacing"
+version = "0.1.0"
+description = "Monthly ad budget pacing from a daily Google Ads or Meta Ads spend export"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "deny32324" }]
+keywords = ["google-ads", "meta-ads", "ppc", "budget", "pacing", "cli"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Environment :: Console",
+    "Topic :: Office/Business :: Financial",
+]
+
+[project.urls]
+Homepage = "https://github.com/deny32324/ads-pacing"
+
+[project.scripts]
+ads-pacing = "ads_pacing.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
